@@ -7,12 +7,12 @@ const refractiveOptics = {
   depth: 0.2,
   curvature: 0.1,
   bendWidth: 0.12,
-  dispersion: 0.4,
+  dispersion: 0,
   frost: 1.2,
   brightness: 0.3,
   specular: 0,
 };
-const frostedOptics = { frost: 16, saturate: 1.3, specular: 0 };
+const frostedOptics = { dispersion: 0, frost: 16, saturate: 1.3, specular: 0 };
 const subscribe = () => () => {};
 const getServerSnapshot = () => false;
 

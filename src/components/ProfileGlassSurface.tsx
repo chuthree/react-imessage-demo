@@ -144,7 +144,6 @@ export default function ProfileGlassSurface({
         curvature: 0,
         bend: 1,
         bendWidth: 0.25,
-        dispersion: 1,
         brightness: 0.08,
       }
     : optics;

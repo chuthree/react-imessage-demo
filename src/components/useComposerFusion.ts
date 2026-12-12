@@ -306,7 +306,7 @@ export default function useComposerFusion(
           if (image) attribute(image, "x", `${offset}`);
         }
         // Replace only the lens-map pixels around the join. Native maps,
-        // dispersion and backdrop filters remain intact everywhere else.
+        // and backdrop filters remain intact everywhere else.
         const merge = material.querySelector('feComposite[result="map"]');
         const displacement = material.querySelector("feDisplacementMap");
         // The pressed input retains its circular lens; only the resting
